@@ -1,0 +1,24 @@
+name: jarvis_assistant
+description: Hybrid voice-first assistant interface.
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  audio_stream_player: ^1.1.0
+  flutter:
+    sdk: flutter
+  flutter_tts: ^4.2.5
+  material_ui: ^1.12.0
+  record: 6.0.0
+  web_socket_channel: ^3.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
